@@ -1,0 +1,10 @@
+{
+  "name": "CairnSeek",
+  "version": "1.0.1",
+  "execution_profiles": [
+    {
+      "device": "cpu",
+      "sequence_type": "protein"
+    }
+  ]
+}
